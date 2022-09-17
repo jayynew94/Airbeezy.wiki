@@ -1,1 +1,46 @@
-Redux store state will go here
+store = {
+  session: {},
+  spots: {
+    allSpots: {
+      [spotId]: {
+        spotData,
+      },
+   OrderedList: [],
+    },
+ 
+    singleSpot: {
+      spotData,
+      SpotImages: [imagesData],
+      Owner: {
+        ownerData,
+      },
+    },
+  },
+  
+  reviews: {
+   
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        ReviewImages: [imagesData],
+      },
+    OrderedList: [],
+    },
+   
+    user: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        Spot: {
+          spotData,
+        },
+        ReviewImages: [imagesData],
+      },
+     OrderedList: [],
+    },
+  },
